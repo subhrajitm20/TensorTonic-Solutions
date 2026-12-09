@@ -4,7 +4,7 @@ def matrix_transpose(A: list) -> np.ndarray:
     """
     Returns the transposed matrix as a NumPy array.
     """
-    # return np.ndarray(A.T)
+    # return np.array(A).T
     # n = len(A)
     # m = len(A[0])
     n,m = np.shape(A)
